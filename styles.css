@@ -66,3 +66,16 @@
   outline: 3px solid var(--navy);
   outline-offset: 3px;
 }
+/* Align status, title, description, and action across the published samples. */
+.published-samples > .card > .status {
+  min-height: 1.2em;
+}
+
+.published-samples > .card > h3 {
+  min-height: 2.6em;
+  margin: 18px 0 16px;
+}
+
+.published-samples > .card > p {
+  flex: 1;
+}
