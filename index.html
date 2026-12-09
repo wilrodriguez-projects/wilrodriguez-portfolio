@@ -9,6 +9,20 @@
   />
   <title>Wil Rodriguez | IT Infrastructure & Cloud</title>
   <link rel="stylesheet" href="styles.css" />
+  <style>
+    .vendor-gallery{margin:42px 0 12px}
+    .vendor-gallery>h3{margin-bottom:8px}
+    .vendor-gallery>p{color:var(--text);line-height:1.6;margin:0 0 22px}
+    .vendor-gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+    .vendor-preview{margin:0;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#fff}
+    .vendor-preview a{display:block;background:var(--soft)}
+    .vendor-preview img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top}
+    .vendor-preview figcaption{display:flex;flex-direction:column;gap:6px;padding:16px 18px 18px;color:var(--text);font-size:14px;line-height:1.45}
+    .vendor-preview figcaption strong{color:var(--navy);font-size:16px}
+    @media(max-width:850px){.vendor-gallery-grid{grid-template-columns:1fr 1fr}}
+    @media(max-width:560px){.vendor-gallery-grid{grid-template-columns:1fr}}
+  </style>
+
 </head>
 
 <body>
@@ -208,6 +222,32 @@
 
         </article>
       </div>
+
+
+      <section class="vendor-gallery" aria-labelledby="vendor-gallery-title">
+        <h3 id="vendor-gallery-title">Vendor dashboard snapshots</h3>
+        <p>Three views of the simulated carrier data: executive readiness, delivery exceptions, and a Power BI page design preview.</p>
+        <div class="vendor-gallery-grid">
+          <figure class="vendor-preview">
+            <a href="assets/vendor-delivery-dashboard/01-executive-readiness.png" target="_blank" rel="noreferrer">
+              <img src="assets/vendor-delivery-dashboard/01-executive-readiness.png" alt="Executive readiness dashboard showing milestone completion, on-time rate, critical gates, overdue actions, and a hold decision." loading="lazy" />
+            </a>
+            <figcaption><strong>Executive readiness</strong><span>Excel dashboard preview · overall status and go/no-go posture</span></figcaption>
+          </figure>
+          <figure class="vendor-preview">
+            <a href="assets/vendor-delivery-dashboard/02-carrier-scorecard.png" target="_blank" rel="noreferrer">
+              <img src="assets/vendor-delivery-dashboard/02-carrier-scorecard.png" alt="Carrier scorecard comparing open critical milestones, overdue milestones, and forecast slip." loading="lazy" />
+            </a>
+            <figcaption><strong>Carrier delivery scorecard</strong><span>Open critical work, overdue items, and schedule variance</span></figcaption>
+          </figure>
+          <figure class="vendor-preview">
+            <a href="assets/vendor-delivery-dashboard/03-power-bi-risk-actions-preview.png" target="_blank" rel="noreferrer">
+              <img src="assets/vendor-delivery-dashboard/03-power-bi-risk-actions-preview.png" alt="Power BI design preview with a risk heatmap, action status, and decision checkpoints." loading="lazy" />
+            </a>
+            <figcaption><strong>Risk, actions &amp; decisions</strong><span>Power BI design preview from the CSV model; PBIX not included</span></figcaption>
+          </figure>
+        </div>
+      </section>
 
       <h3>Additional infrastructure projects</h3>
       <div class="cards">
