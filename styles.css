@@ -46,3 +46,23 @@
 .project-button:hover {
   background: #071a3b;
 }
+
+
+/* Keep project cards and their calls to action aligned within each row. */
+.cards > .card {
+  display: flex;
+  flex-direction: column;
+}
+
+.cards > .card > .project-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  margin: auto auto 0;
+}
+
+.cards > .card > .project-button:focus-visible {
+  outline: 3px solid var(--navy);
+  outline-offset: 3px;
+}
