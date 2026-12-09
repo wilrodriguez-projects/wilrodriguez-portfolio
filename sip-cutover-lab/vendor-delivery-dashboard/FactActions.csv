@@ -1,0 +1,13 @@
+﻿ActionID,CarrierID,RelatedMilestoneID,Action,DueDate,Status,Priority,OwnerRole,Checkpoint,DecisionNote
+A-001,C-NTH,M-012,Obtain written construction crew ETA and dispatch confirmation,2026-12-08,Blocked,High,Regional Delivery Manager,Dec 09 14:00 checkpoint,Escalate to regional director if dispatch window is not confirmed
+A-002,C-NTH,M-012,Secure building access letter and named escort for field crew,2026-12-05,Blocked,High,Facilities Lead,Dec 09 12:00,Building access is a controllable dependency; confirm site sponsor
+A-003,C-ATL,M-006,Reconcile CSR exception and reconfirm all 120 DIDs on port request,2026-12-09,In Progress,High,Telecom Lead,Dec 10 10:00,Freeze approved number list; any delta requires change control
+A-004,C-ATL,M-006,Obtain written port window confirmation and carrier escalation contact,2026-12-10,Open,High,Carrier PM,Dec 10 15:00,Keep Dec 18 target conditional until received
+A-005,C-NTH,M-013,Run circuit acceptance test after demarc handoff,2026-12-12,Open,High,Network Lead,Dec 12 16:00,"Record throughput, latency, jitter, packet loss, and evidence link"
+A-006,C-NTH,M-014,Verify QoS policy and voice quality thresholds on primary path,2026-12-13,Open,High,Network Engineering,Dec 13 15:00,Use design-approved thresholds; no undocumented exception
+A-007,C-MER,M-020,Confirm primary and backup after-hours carrier coverage,2026-12-10,In Progress,Medium,Service Delivery Lead,Dec 10 12:00,Require named contacts and response expectations
+A-008,C-MER,M-019,Confirm named interop test engineer and NOC backup,2026-12-11,Open,Medium,Carrier PM,Dec 11 12:00,Confirm bridge details and escalation route
+A-009,C-ATL,M-021,Submit final carrier change tickets after readiness gates pass,2026-12-15,Open,High,Change Manager,Dec 15 10:00,Do not submit against a forecast-only acceptance result
+A-010,C-XALL,M-022,"Rehearse carrier bridge, call tree, cutover script, and rollback triggers",2026-12-16,Open,High,Program Manager,Dec 16 15:00,Capture attendance and issue log
+A-011,C-XALL,M-023,"Prepare go/no-go pack with evidence, open risks, and sponsor decision",2026-12-17,Open,High,Program Manager,Dec 17 10:00,"Recommendation must follow agreed gates, not calendar pressure"
+A-012,C-MER,M-008,Prepare T+60 minute post-port reconciliation and Ops handoff,2026-12-18,Open,Medium,Operations Lead,Dec 17 16:00,No closure until ownership and unresolved exceptions are accepted

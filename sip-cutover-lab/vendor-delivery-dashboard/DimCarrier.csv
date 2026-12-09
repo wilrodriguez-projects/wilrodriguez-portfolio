@@ -1,0 +1,5 @@
+﻿CarrierID,Carrier,Role,ServiceScope,EscalationTier,Fictional
+C-ATL,Atlas Voice Services,"SIP trunking, number porting, inbound routing",120 DIDs; SIP trunk; porting; emergency routing,Account Director,True
+C-NTH,Northstar Fiber Network,Access circuit and demarc delivery,Primary access circuit; demarc extension; bandwidth acceptance,Regional Delivery Manager,True
+C-MER,Meridian Telecom Exchange,E911 records and interconnect test support,E911 data validation; interop test bridge; escalation coverage,Service Delivery Lead,True
+C-XALL,Cross-carrier PMO,Program-level multi-carrier coordination,"Joint bridge, change authorization, integrated go/no-go",Program Sponsor,True
