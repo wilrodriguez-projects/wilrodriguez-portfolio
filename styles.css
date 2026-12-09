@@ -79,3 +79,30 @@
 .published-samples > .card > p {
   flex: 1;
 }
+/* Keep the cloud and technical project cards aligned in consistent rows. */
+.project-collection-cards > .card {
+  min-height: 340px;
+}
+
+.project-collection-cards > .card > .status {
+  min-height: 1.2em;
+}
+
+.project-collection-cards > .card > h3 {
+  min-height: 3.9em;
+  margin: 18px 0 16px;
+}
+
+.project-collection-cards > .card > p {
+  flex: 1;
+}
+
+.project-collection-cards > .card:last-child:nth-child(3n + 1) {
+  grid-column: 2;
+}
+
+@media (max-width: 1000px) {
+  .project-collection-cards > .card:last-child:nth-child(3n + 1) {
+    grid-column: auto;
+  }
+}
